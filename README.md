@@ -30,11 +30,6 @@ Atualmente também estou evoluindo em tecnologias como TypeScript, React e Vite.
 
 ## 📌 Projetos em destaque
 
-### 🧠 StoneWise (Projeto em equipe)
-🔗 https://github.com/leds-cachoeiro/project-stonewise
-
----
-
 ### 🧮 Calculadora de Fórmulas – Jacitec IFES
 
 Projeto desenvolvido para a Jornada de Ciência, Tecnologia e Cultura do IFES.
